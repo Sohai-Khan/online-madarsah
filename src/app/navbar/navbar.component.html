@@ -1,0 +1,62 @@
+<nav>
+  <div class="top-border">
+    <div class="logo">
+      <img src="/assets/logo.svg" alt="">
+    </div>
+
+    <div class="nav-links">
+      <ul>
+        <li><a routerLink="" routerLinkActive="active-link" [routerLinkActiveOptions]="{ exact: true }">Home</a></li>
+        <li><a routerLink="/about" routerLinkActive="active-link">About</a></li>
+
+        <div class="dropdown">
+          <li><a routerLink="/pages" routerLinkActive="active-link" class="dropbtn">Pages</a></li>
+          <div class="dropdown-content">
+            <a href="">List 1</a>
+            <a href="">List 2</a>
+            <a href="">List 3</a>
+          </div>
+        </div>
+
+        <li><a routerLink="/service" routerLinkActive="active-link">Service</a></li>
+        <li><a routerLink="/courses" routerLinkActive="active-link">Courses</a></li>
+        <li><a routerLink="/blog" routerLinkActive="active-link">Blog</a></li>
+        <li><a routerLink="/contact" routerLinkActive="active-link">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="icon-btn">
+      <div class="icon">
+        <!-- 🔍 SEARCH ICON + TOGGLE FUNCTION -->
+        <span (click)="toggleSearch()" class="search-icon">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </span>
+
+        <!-- Search Form -->
+        <form *ngIf="showSearch" (ngSubmit)="searchPage()" class="search-form">
+          <input
+            type="text"
+            name="search"
+            id="search"
+            [(ngModel)]="searchQuery"
+            placeholder="Search..."
+            class="search-input"
+          />
+          <button type="submit" class="search-btn">
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </form>
+
+        <a href="#">
+          <i class="fa-regular fa-user"></i>
+        </a>
+      </div>
+
+      <div class="btn">
+        <a href="#">
+          <button type="button">Quick Join Now</button>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
