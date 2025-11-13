@@ -1,0 +1,44 @@
+:host{
+    width: 100%;
+    box-sizing: border-box;
+    height: 100%;
+    margin: 0%;
+}
+
+.pages-top {
+    background-image: url('/assets/About-bg.jpeg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 30%;
+    padding: 40px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    line-height: 1.6;
+    margin-top: 50px;
+
+    & h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+        font-weight: bold;
+    }
+
+    & p {
+        font-size: 14px;
+        max-width: 800px;
+        color: thistle;
+    }
+}
+
+.bismillah{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: -100px;
+}
