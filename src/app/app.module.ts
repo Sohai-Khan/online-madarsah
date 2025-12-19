@@ -8,6 +8,7 @@ import { HomeComponent } from './home/home.component';
 import { AboutComponent } from './about/about.component';
 import { FooterComponent } from './footer/footer.component';
 import { PagesComponent } from './pages/pages.component';
+import { ServicesComponent } from './services/services.component';
 
 @NgModule({
   declarations: [
@@ -16,7 +17,8 @@ import { PagesComponent } from './pages/pages.component';
     HomeComponent,
     AboutComponent,
     FooterComponent,
-    PagesComponent
+    PagesComponent,
+    ServicesComponent
   ],
   imports: [
     BrowserModule,
