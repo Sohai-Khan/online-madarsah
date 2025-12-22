@@ -112,7 +112,7 @@ nav{
         align-items: center;
         gap: 5px;   
 
-        & a, span{
+        & :is(a, span){
             text-decoration: none;
             background-color: aliceblue;
             border-radius: 50%;

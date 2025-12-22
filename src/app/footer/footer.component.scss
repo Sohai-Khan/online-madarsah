@@ -1,6 +1,7 @@
 .footer-main{
     background-image: url('/assets/footer-bg');
-    color: white;
+    /* color: #fff; */
+
 
     .main-container{
         display: flex;
@@ -8,6 +9,7 @@
         justify-content: space-around;
         align-items: center;
         padding: 50px;
+        color: #fff;
 
         .logo-icon-text{
             display: flex;
@@ -131,7 +133,7 @@
                     }
                 }
 
-                a{
+               :is(a){
                     display: flex;
                     justify-content: center;
                     align-items: center;
