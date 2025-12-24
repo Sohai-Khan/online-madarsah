@@ -181,3 +181,32 @@
         }
     }
 }
+
+@media screen and (max-width: 768px){
+    .footer-main{
+        .main-container{
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+            text-align: left;
+            padding: 10px;
+
+            .logo-icon-text, .newsletter-emaiInput{
+                margin-bottom: 30px;
+                align-items: left;
+                text-align: left;
+                gap: 10px;
+            }
+
+            .links-h, .other-links-h{
+                display: none;
+            }
+
+            .newsletter-emaiInput .email-area{
+                width: 100%;
+            }
+        }
+    
+}
+}

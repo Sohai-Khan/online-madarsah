@@ -8,6 +8,11 @@ import { Component } from '@angular/core';
 export class NavbarComponent {
   showSearch = false;
   searchQuery: string = '';
+  isMenuOpen = false;
+
+  toggleMenu() {
+    this.isMenuOpen = !this.isMenuOpen;
+  }
 
   toggleSearch() {
     this.showSearch = !this.showSearch;
@@ -45,4 +50,7 @@ export class NavbarComponent {
 
     alert(`No matches found for "${this.searchQuery}".`);
   }
+  
 }
+
+
