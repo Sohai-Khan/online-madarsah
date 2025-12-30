@@ -228,3 +228,72 @@ button:hover {
   height: 500px;
   border: none;
 }
+
+@media (max-width: 768px) {
+    .info-containers{
+        flex-direction: column;
+        align-items: center;
+
+        .address, .phone, .email{
+            flex-direction: row;
+            justify-content: space-around;
+            width: 80%;
+            height: 172px;
+
+            .details{
+                text-align: center;
+
+                h3{
+                    font-size: 30px;
+                }
+
+                p{
+                    font-size: 22px;
+                }
+            }
+        }
+    }
+
+    .contact-form {
+        padding: 10px;
+    }
+
+    .form-container {
+        padding: 20px;
+
+        .form-header{
+            margin-bottom: 15px;
+            justify-content: center;
+            text-align: center;
+
+        } h2 {
+            font-size: 44px;
+        }
+
+        p {
+            font-size: 22px;
+            color: thistle;
+            line-height: 25px;
+        }
+    }
+
+    .input-group {
+        margin-bottom: 15px;
+
+        label {
+            font-size: 18px;
+        }
+
+        input,
+        textarea {
+            font-size: 18px;
+            padding: 10px;
+            height: 65px;
+        }
+    }
+
+    button {
+        font-size: 20px;
+        padding: 25px;
+    }
+}

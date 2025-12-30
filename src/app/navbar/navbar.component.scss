@@ -273,10 +273,12 @@ nav{
         left: 0;
         background-color: #1d1d1de5;
         width: 100%;
+        max-width: 800px;
         height: auto;
         padding: 25px 0;
         z-index: 9999;
         height: 100%;
+        margin-top: 40px;
     }
 
     .nav-links ul{
@@ -290,17 +292,16 @@ nav{
         display: flex;
         flex-direction: column;
         margin: 20px;
-        // margin-top: 20px;
         text-align: left;
         font-weight: lighter;
         font-size: 1.5em;
         background-color: turquoise;
-        padding: 05px;
+        padding: 10px;
         width: 100%;
 
         a{
             font-size: 1.2em;
-            color: rgb(255, 217, 0);
+            color: rgb(0, 0, 0);
         }
     }
 
@@ -352,5 +353,21 @@ nav{
         align-items: center;
         width: 100%;
         margin-top: 40px;
+    }
+
+    .nav-links ul {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+
+        li{
+            margin: 10px;
+            background-color: turquoise;
+            padding: 12px;
+            width: 100%;
+            a{
+                font-size: 1.2em;
+            }
+        }
     }
 }

@@ -135,9 +135,84 @@
                 transition: background-color 0.3s ease;
                 text-align: left;
 
+                a{
+                    text-decoration: none;
+                    color: rgb(0, 0, 0);
+                }
+
                 &:hover{
                     background-color: #45a049;
                 }
             }
+    }
+}
+
+@media (max-width: 1200px) {
+    .services-top-heading{
+        padding: 70px;
+
+        & h1 {
+            font-size: 36px;
+        }
+
+        & p {
+            font-size: 20px;
+            max-width: 90%;
+        }
+    }
+
+    .service-main-containers {
+        padding: 5px;
+        gap: 50px;
+
+        .container-1,
+        .container-2,
+        .container-3,
+        .container-4,
+        .container-5,
+        .container-6{
+            width: 650px;
+            height: 600px;
+            font-size: 1.5rem;
+
+            .image1{
+                width: 150px;
+                height: 150px;
+                margin-left: -400px;
+                margin-top: -170px;
+
+                img{
+                    width: 80px;
+                    height: 80px;
+                }
+            }
+
+            .para{
+                padding: 30px;
+                text-align: left;
+
+                h2{
+                    font-size: 35px;
+                }
+
+                p{
+                    font-size: 25px;
+                }
+            }
+
+            button{
+                margin-bottom: -310px;
+                padding: 15px 30px;
+                width: 650px;
+                height: 90px;
+                font-size: 20px;
+             
+                a{
+                    text-decoration: none;
+                    color: rgb(0, 0, 0);
+                }
+
+            }
+        }
     }
 }

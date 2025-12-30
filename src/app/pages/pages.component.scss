@@ -275,3 +275,78 @@
 }
 
 
+@media (max-width: 768px) {
+    .pages-top {
+        height: 80%;
+        padding: 80px;
+
+        & h1 {
+            font-size: 42px;
+        }
+
+        & p {
+            font-size: 20px;
+            max-width: 80%;
+            color: thistle;
+            line-height: 25px;
+        }
+    }
+
+    .bismillah{
+        margin-top: 20px;
+        margin-bottom: -50px;
+    }
+
+    .main-c {
+        padding: 20px;
+
+        .p-container {
+            .paragraph {
+                width: 100%;
+                height: auto;
+                padding: 30px;
+
+                p {
+                    font-size: 18px;
+                }
+            }
+        }
+
+        .time-container {
+            flex-direction: row;
+            gap: 20px;
+            height: auto;
+            padding: 30px;
+            width: 100%;
+            margin-top: -25px;
+
+            .time {
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                width: 100%;
+                p {
+                    font-size: 28px;
+                    color: #000;
+                }
+            }
+        }
+
+        .namaz-time-containers {
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 20px;
+
+            .fajr,
+            .sunrise,
+            .dhuhr,
+            .asr,
+            .maghrib,
+            .isha {
+                width: 100%;
+                font-size: 1.5em;
+            }
+        }
+    }
+}
